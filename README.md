@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hello! I'm Zhenxiong Tang 👋
 
-<!--
-**ZhenxiongTang/ZhenxiongTang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍🎓 Academic Background
+- 🎓 **Degree:** Master's Student
+- 🔬 **Research Area:** Lesion Detection
+- 🏫 **Institution:** China West Normal University (CWNU)
 
-Here are some ideas to get you started:
+### 🔭 Research Interests
+- **Lesion Detection**
+- **Deep Learning in Medical Imaging**
+- **Computer-Aided Diagnosis (CAD)**
+- **Medical Image Processing**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Currently Learning
+- State-of-the-art object detection methods
+- Medical image preprocessing and augmentation techniques
+
+### 📫 Contact Me
+- **Email:** huahuo65@stu.cwnu.edu.cn
+
+### 📈 GitHub Stats
+![Zhenxiong's GitHub stats](https://github-readme-stats.vercel.app/api?username=ZhenxiongTang&show_icons=true&theme=default)
+
+---
+*Dedicated to advancing medical AI for better healthcare outcomes* 🏥✨
